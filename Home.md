@@ -56,7 +56,7 @@ public class example {
 }
 ```
 
-#### Contents of the socket response
+#### Contents of the socket response (all are optional)
 
 | Key            | Type    | Description                                                                                                           
 |----------------|---------|---
