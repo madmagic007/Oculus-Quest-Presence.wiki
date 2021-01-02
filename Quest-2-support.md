@@ -3,6 +3,6 @@ Because of an issue in the Quest 2's os, the one permission that is needed for t
 
 * Connect the Quest 2 to your computer and open sidequest. Make sure the Quest 2 is detected by sidequest and that the apk is already installed.
 * Click the "Run ADB commands" button at the top right and click on "CUSTOM COMMAND".
-* Enter ``adb shell "package=com.madmagic.oqrpc; op=PACKAGE_USAGE_STATS; appops set $package $op allow --user `dumpsys package $package | grep userId= | grep -Eo '[0-9]+'`"`` and click Run command.
+* Enter ``adb shell "package=com.madmagic.oqrpc; op=GET_USAGE_STATS; appops set $package $op allow --user `dumpsys package $package | grep userId= | grep -Eo '[0-9]+'`"`` and click Run command.
 * If everything was succesfull, it should say "Command completed".
 
