@@ -1,4 +1,5 @@
 # Quest 2 support
+## For some reason this command doesn't work on Mac. you have to use a windows machine to run it. 
 Because of an issue in the Quest 2's os, the one permission that is needed for this tool to work, could not be granted in the app itself. Therefore an ADB command has to be ran. Follow these steps:
 
 * Connect the Quest 2 to your computer and open sidequest. Make sure the Quest 2 is detected by sidequest and that the apk is already installed.
