@@ -2,7 +2,7 @@
 Modules are expansions for the OQRPC tool. Modules allow for more detailed information about the current topmost program on the quest to be showed in the Discord Rich Presence. 
 
 ## Initializing a module
-First a JSON file must be created in the external directory `sdcard/OQRPC Modules/`. The file name must be unique, it is recommended to use the package name of the app the module is designed for, followed by the .json extension. 
+First a JSON file must be created in the external directory `sdcard/android/data/com.madmagic.oqrpc/files/OQRPC Modules/`. The file name must be unique, it is recommended to use the package name of the app the module is designed for, followed by the .json extension. 
 
 #### Contents of the JSON file
 |Key        |Type   |Required|Description
